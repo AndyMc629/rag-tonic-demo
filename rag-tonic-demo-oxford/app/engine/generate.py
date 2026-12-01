@@ -18,7 +18,7 @@ logger = logging.getLogger()
 
 
 def generate_datasource(service_context):
-    logger.info("Creating new index")
+    logger.info("Creating new index.")
     # load the documents and create the index
     documents = get_documents()
     index = VectorStoreIndex.from_documents(documents, service_context=service_context)
